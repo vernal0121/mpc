@@ -1,0 +1,4 @@
+source;share/pi_12dof_release_v1/local_setup.bash
+source;share/pi_12dof_release_v1/local_setup.dsv
+source;share/pi_12dof_release_v1/local_setup.sh
+source;share/pi_12dof_release_v1/local_setup.zsh

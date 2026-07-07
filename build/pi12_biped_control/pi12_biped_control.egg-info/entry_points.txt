@@ -1,0 +1,3 @@
+[console_scripts]
+controller = pi12_biped_control.controller_node:main
+csv_logger = pi12_biped_control.csv_logger_node:main

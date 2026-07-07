@@ -1,0 +1,10 @@
+.build/
+build_mujoco/
+install/
+log/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/
+.vscode/

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/control_unit_tests.dir/test_cpp/control_unit_tests.cpp.o -o control_unit_tests  -Wl,-rpath,/home/ty/.mujoco/mujoco-3.3.6/lib libpi12_control_core.a /usr/lib/x86_64-linux-gnu/libyaml-cpp.so.0.7.0 /home/ty/.mujoco/mujoco-3.3.6/lib/libmujoco.so -lglfw -ldl -lpthread 

@@ -1,0 +1,13 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 1000
+    use_sim_time: true
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    effort_controller:
+      type: effort_controllers/JointGroupEffortController
+effort_controller:
+  ros__parameters:
+    joints: [r_hip_pitch_joint, r_hip_roll_joint, r_thigh_joint, r_calf_joint, r_ankle_pitch_joint, r_ankle_roll_joint,
+             l_hip_pitch_joint, l_hip_roll_joint, l_thigh_joint, l_calf_joint, l_ankle_pitch_joint, l_ankle_roll_joint]
+

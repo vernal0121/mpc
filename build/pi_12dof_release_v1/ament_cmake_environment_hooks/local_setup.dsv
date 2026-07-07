@@ -1,0 +1,2 @@
+source;share/pi_12dof_release_v1/environment/ament_prefix_path.sh
+source;share/pi_12dof_release_v1/environment/path.sh

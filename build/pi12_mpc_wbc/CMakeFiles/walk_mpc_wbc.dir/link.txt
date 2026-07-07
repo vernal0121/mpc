@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/walk_mpc_wbc.dir/src/mujoco_control/main.cpp.o -o walk_mpc_wbc  -Wl,-rpath,/home/ty/.mujoco/mujoco-3.3.6/lib libpi12_control_core.a /usr/lib/x86_64-linux-gnu/libyaml-cpp.so.0.7.0 /home/ty/.mujoco/mujoco-3.3.6/lib/libmujoco.so -lglfw -ldl -lpthread 

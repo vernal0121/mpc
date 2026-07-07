@@ -1,0 +1,9 @@
+setuptools
+numpy<2
+scipy
+osqp<2,>=1
+pin<3
+trimesh
+
+[test]
+pytest<8,>=7.4

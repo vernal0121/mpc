@@ -1,0 +1,9 @@
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/uninstall.dir
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/pi_12dof_release_v1_uninstall.dir
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/test.dir
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/edit_cache.dir
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/rebuild_cache.dir
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/list_install_components.dir
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/install.dir
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/install/local.dir
+/home/ty/Desktop/mpc/build/pi_12dof_release_v1/CMakeFiles/install/strip.dir

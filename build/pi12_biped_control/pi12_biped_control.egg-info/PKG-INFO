@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: pi12_biped_control
+Version: 1.0.0
+Requires-Dist: setuptools
+Requires-Dist: numpy<2
+Requires-Dist: scipy
+Requires-Dist: osqp<2,>=1
+Requires-Dist: pin<3
+Requires-Dist: trimesh
+Provides-Extra: test
+Requires-Dist: pytest<8,>=7.4; extra == "test"
+Dynamic: provides-extra
+Dynamic: requires-dist

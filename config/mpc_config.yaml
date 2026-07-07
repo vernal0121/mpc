@@ -1,0 +1,50 @@
+simulation:
+  physics_dt: 0.001
+  control_dt: 0.004
+  mpc_dt: 0.02
+  duration: 0.0
+  spawn_height: 0.305
+  max_position_lead: 0.04
+  command_filter_time: 0.15
+
+robot:
+  mass: 6.93973513
+  inertia_diag: [0.17988, 0.15310, 0.04121]
+  nominal_q: [-0.25, 0.0, 0.0, 0.65, -0.4, 0.0, -0.25, 0.0, 0.0, 0.65, -0.4, 0.0]
+  torque_limit: [21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21]
+
+gait:
+  swing_time: 0.38
+  double_support_time: 0.12
+  contact_force_threshold: 8.0
+  touchdown_min_phase: 0.75
+  touchdown_debounce: 0.02
+  step_height: 0.025
+  kp_vx: 0.12
+  kp_vy: 0.10
+  kp_wz: 0.08
+
+mpc:
+  horizon: 10
+  friction: 0.65
+  fz_max: 100.0
+  foot_half_length: 0.08475
+  foot_half_width: 0.036
+  state_weight: [80, 80, 250, 100, 100, 30, 40, 40, 25, 4, 4, 2]
+  input_weight: 0.0002
+
+wbc:
+  contact_weight: 10000.0
+  base_weight: 1000.0
+  swing_weight: 1800.0
+  posture_weight: 10.0
+  regularization: 0.000001
+  base_kp: [40, 40, 100, 20, 12, 15]
+  base_kd: [12, 12, 18, 12, 20, 6]
+  swing_kp: 120.0
+  swing_kd: 20.0
+  posture_kp: 35.0
+  posture_kd: 3.0
+
+estimator:
+  velocity_filter_alpha: 0.2
